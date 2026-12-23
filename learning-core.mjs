@@ -56,7 +56,7 @@ export const localBasicsDialogue = [
     'Der Kurs kann steigen, aber auch fallen – ein Gewinn ist nicht sicher.',
   ]},
   {title:'Was ist eigentlich ein ETF?',mood:'explain',sentences:[
-    'Ein ETF ist ein Fonds, der viele Anlagen zusammenfasst.',
+    'Ein ETF (Exchange Traded Fund) ist ein an der Börse gehandelter Fonds, der mehrere Anlagen zusammenfasst.',
     'Ein Aktien-ETF hält zum Beispiel Anteile an vielen Unternehmen.',
     'So kannst du mit einem Kauf an der Entwicklung vieler Unternehmen teilhaben.',
     'Der Wert deines ETFs kann dabei steigen und fallen.',
@@ -108,7 +108,7 @@ export function localShuffledQuiz(questions,random=Math.random){
 }
 export const localNutshellCards=[
  {title:'Was ist eine Aktie?',text:'Eine Aktie ist ein kleiner Anteil an einem Unternehmen. Ihr Kurs kann steigen oder fallen. Wenn du nur eine Aktie hältst, hängt dein Ergebnis stark von diesem Unternehmen ab.'},
- {title:'Was ist ein ETF?',text:'Ein ETF bündelt mehrere Anlagen in einem Fonds. Ein Aktien-ETF enthält Aktien vieler Unternehmen. Mit einem Kauf beteiligst du dich an ihrer gemeinsamen Entwicklung.'},
+ {title:'Was ist ein ETF?',text:'Ein ETF (Exchange Traded Fund) ist ein an der Börse gehandelter Fonds, der mehrere Anlagen bündelt. Ein Aktien-ETF enthält Aktien vieler Unternehmen. Mit einem Kauf beteiligst du dich an ihrer gemeinsamen Entwicklung.'},
  {title:'Was ist ein Portfolio?',text:'Dein Portfolio umfasst alle deine Geldanlagen. Es kann aus einem ETF oder mehreren Anlagen bestehen. Ihre Anteile bestimmen, welche Entwicklungen dein Ergebnis besonders beeinflussen.'},
  {title:'Warum das Geld verteilen?',text:'Verschiedene Unternehmen, Branchen und Regionen verteilen die Abhängigkeit von einzelnen Entwicklungen. Das nennt man Diversifikation. Mehrere ETFs mit denselben Inhalten bringen nicht automatisch mehr Streuung.'},
  {title:'Was bedeutet Risiko?',text:'Der Wert deiner Anlage kann fallen, auch über längere Zeit. Brauchst du das Geld dann, könntest du mit Verlust verkaufen müssen.'},

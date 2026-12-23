@@ -31,3 +31,8 @@
 .igel-chat-actions button{font-size:14px;line-height:1.4;min-height:42px;padding:8px 12px;flex:1}
 #igel-chat-launch:focus-visible,#igel-chat-root button:focus-visible,#igel-chat-root textarea:focus-visible{outline:3px solid #b78939;outline-offset:3px}
 @media(max-width:600px){#igel-chat-launch{right:12px;bottom:12px}#igel-chat-panel{right:8px;bottom:8px;width:calc(100vw - 16px);height:calc(100dvh - 16px)}.igel-chat-header{padding:8px 12px}.igel-chat-header img{width:52px;height:52px}.igel-chat-settings{padding:8px 12px;max-height:30%}}
+
+/* Öffentliche Version: Lotti bleibt als deaktivierte Funktion erkennbar. */
+#public-chat-placeholder #igel-chat-launch{background:#e8e8e8;color:#606060;border-color:#bdbdbd;box-shadow:none;cursor:not-allowed;opacity:1;transform:none;text-align:left}
+#public-chat-placeholder #igel-chat-launch img{filter:grayscale(1);opacity:.65}
+#public-chat-placeholder #igel-chat-launch small{display:block;font-size:12px;line-height:1.4;font-weight:400;color:#666}
