@@ -4,21 +4,7 @@ Portfolio Lab ist eine interaktive Lernplattform zum Thema Aktien-ETFs. Sie verm
 
 ## Plattform öffnen
 
-Die veröffentlichte Plattform ist über **[GitHub Pages](https://jennifer7283.github.io/portfolio-lab-web/?version=7e8ccfe)** erreichbar. Für den Aufruf ist keine Installation erforderlich. Änderungen an einer lokal gespeicherten Kopie erscheinen dort erst nach ihrer Veröffentlichung.
-
-Alternativ lässt sich die Version aus diesem Repository lokal öffnen:
-
-1. Das Repository herunterladen und entpacken oder klonen.
-2. Im Terminal in den Ordner mit der Datei `index.html` wechseln.
-3. Einen lokalen Webserver starten, beispielsweise mit einer vorhandenen Python-3-Installation:
-
-   ```bash
-   python3 -m http.server 8000 --bind 127.0.0.1
-   ```
-
-4. Im Browser **[http://127.0.0.1:8000](http://127.0.0.1:8000)** öffnen. Der Server bleibt aktiv, solange der Terminalprozess läuft. Mit `Strg+C` wird er beendet.
-
-Die Datei `index.html` sollte über einen Webserver geöffnet werden. Ein Doppelklick auf die Datei kann das Laden der JavaScript-Module verhindern.
+Die veröffentlichte Plattform ist über **[GitHub Pages](https://jennifer7283.github.io/portfolio-lab-web/?version=7e8ccfe)** erreichbar. Für den Aufruf ist keine Installation erforderlich.
 
 ### Analysedaten importieren
 
