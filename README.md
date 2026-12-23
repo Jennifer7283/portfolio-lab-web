@@ -4,7 +4,7 @@ Portfolio Lab ist eine interaktive Lernplattform zum Thema Aktien-ETFs. Sie verm
 
 ## Plattform öffnen
 
-Die veröffentlichte Plattform ist über **[GitHub Pages](https://jennifer7283.github.io/portfolio-lab-web/)** erreichbar. Für den Aufruf ist keine Installation erforderlich. Änderungen an einer lokal gespeicherten Kopie erscheinen dort erst nach ihrer Veröffentlichung.
+Die veröffentlichte Plattform ist über **[GitHub Pages](https://jennifer7283.github.io/portfolio-lab-web/?version=7e8ccfe)** erreichbar. Für den Aufruf ist keine Installation erforderlich. Änderungen an einer lokal gespeicherten Kopie erscheinen dort erst nach ihrer Veröffentlichung.
 
 Alternativ lässt sich die Version aus diesem Repository lokal öffnen:
 
